@@ -1,0 +1,3 @@
+[submodule "QuantumGridAI/QuantumGrid-AI"]
+	path = QuantumGridAI/QuantumGrid-AI
+	url = https://github.com/dhatchina1028/QuantumGridAi-Project.git
